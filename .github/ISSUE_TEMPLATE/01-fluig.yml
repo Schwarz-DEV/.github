@@ -1,7 +1,7 @@
 name: "Chamado do Fluig"
 description: "Registre uma demanda originada em chamado do TOTVS Fluig."
 title: "Fluig 12345: "
-labels: ["fluig", "needs-triage"]
+labels: ["fluig"]
 projects: ["Schwarz-DEV/1"]
 
 body:
